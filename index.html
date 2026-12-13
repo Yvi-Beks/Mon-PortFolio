@@ -1,161 +1,115 @@
+<!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title> BNYM </title>
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <nav>
-      <h1>
-        <span class="material-symbols-outlined">
-          magic_button
-        </span>
-        BEKOUMA NGAMVA Yvanna Manuella
-      </h1>
-      <ul>
-        <li>
-          yvibeks099@gmail.com
-          <span class="material-symbols-outlined">
-            call_made
-          </span>
-        </li>
-        <li id="dark-light-mode" onclick="changeDarkMode()">Dark mode</li>
-      </ul>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Portfolio de Yvanna Bekouma — développement web, systèmes d'information et projets numériques.">
+  <meta property="og:title" content="Yvanna Bekouma — Portfolio">
+  <meta property="og:description" content="Développement web · Systèmes d'information · Projets numériques">
+  <title>Yvanna Bekouma — Développeuse web | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <nav class="navbar" aria-label="Navigation principale">
+      <a class="brand" href="#home" aria-label="Accueil"><span class="brand-mark">YB</span><span>Yvanna<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">À propos</a>
+        <a href="#skills">Compétences</a>
+        <a href="#projects">Projets</a>
+        <a class="nav-contact" href="#contact">Me contacter <span>↗</span></a>
+      </div>
     </nav>
 
-    <header>
-      <div class="header-left">
-        <small
-          ><span class="material-symbols-outlined">
-            home_pin
-          </span>
-          Bonneuil-Sur-Marne(Paris)</small
-        >
-        <h1>Hello,<br/> je suis Yvanna BEKOUMA</h1>
-        <p> Ingénieure en Management de Systèmes d'Informations</p>
-
-        <div class="links">
-          <a href="">
-            Email
-            <span class="material-symbols-outlined">
-              call_made
-            </span></a>
-
-          <a href="https://www.linkedin.com/feed/">
-            LinkedIn
-            <span class="material-symbols-outlined">
-              call_made
-            </span></a
-          >
-          <a href="curriculum vitae.pdf"
-            >Curriculum
-            <span class="material-symbols-outlined">
-              call_made
-            </span></a
-          >
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <div class="availability"><span class="pulse"></span> PORTFOLIO · DÉVELOPPEMENT WEB</div>
+          <p class="hero-kicker">Bonjour, je suis</p>
+          <h1>Yvanna<br><span>Bekouma.</span></h1>
+          <p class="hero-role">Développement web <i>·</i> Systèmes d'information <i>·</i> Projets numériques</p>
+          <p class="hero-text">Je conçois et améliore des expériences numériques en combinant curiosité technique, sens du détail et compréhension des besoins utilisateurs.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Découvrir mes projets <span>↘</span></a>
+            <a class="button button-quiet" href="curriculum%20vitae.pdf" target="_blank" rel="noreferrer">Voir mon CV <span>↗</span></a>
+          </div>
+          <div class="hero-meta"><span>Basée en région parisienne</span><span class="meta-line"></span><span>Ouverte aux opportunités en alternance</span></div>
         </div>
-      </div>
-      <div class="header-right">
-        <img
-          src="Figures/logo.png" alt="logo-photo" />
-      </div>
-    </header>
-
-    <section class="about">
-      <h4>À propos de moi</h4>
-      <p>
-       Je suis actuellement étudiante à Hetic(Prepa-Master-Digital) où j'éffectue une année de 
-    préparation pour intégrer le cursus Data Analyst.</p>
-
-    <section class="skills-section">
-      <h3>Compétences</h3>
-      <div class="skill"> 
-            <div>
-              <p>Développement Web:</p>
-              <p>Python,</p>
-              <p>Javascript,</p>
-              <p> Php,html/css </p>
-            </div>
-            <div>
-              <p>Bases de données:</p>
-              <p> Mongo Db,</p>
-              <p> Neo4j</p>
-            </div>
-            <div>
-              <p>Gestion de Projet:</p>
-              <p>WordPress,
-              <p>  Joomla</p>
-            </div>
-        </section>
-
-    <section class="images">
-      <div class="image-card">
-        <div class="image-left">
-          <img
-            src="Figures/Capture d'écran 2024-11-29 061501.png"
-            alt="CMS"
-          />
+        <div class="hero-visual">
+          <div class="visual-frame">
+            <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+            <img src="Figures/logo.png" alt="Portrait de Yvanna Bekouma" class="profile-image">
+            <div class="floating-card"><span class="floating-icon">✳</span><span><strong>Curiosité</strong><small>Apprendre · Construire · Améliorer</small></span></div>
+          </div>
+          <div class="visual-caption">01 / PROFIL</div>
         </div>
-        <div class="image-right">
-          <h1>Vètements en ligne</h1>
-          <p>
-            Ici, j'ai un blog de vètements en ligne, qui va me permettre d'ajuster des vètements
-            avec leurs prix pour permettre aux clients de visiter et d'acheter avec n'importe quel
-            budget.
-          </p>
-        </div>
-      </div>
+      </section>
 
-      <div class="image-card">
-        <div class="image-left">
-          <img
-            src="Figures/bo3.png"
-            alt="parcs"
-          />
-        </div>
-        <div class="image-right">
-          <h1>Application mobile d'école</h1>
-          <p>
-            Dernièrement dans notre école, nous avons créee une application mobile qui nous 
-            permettait de faciliter la communication entre les nouveaux étudiants d'une mème 
-            promotion et les enseignants.
-          </p>
-        </div>
-      </div>
+      <section class="intro-strip" aria-label="Domaines d'intérêt">
+        <span>WEB DEVELOPMENT</span><b>✳</b><span>USER EXPERIENCE</span><b>✳</b><span>INFORMATION SYSTEMS</span><b>✳</b><span>CONTINUOUS LEARNING</span>
+      </section>
 
-      <div class="image-card">
-        <div class="image-left">
-          <img
-            src="Figures/bo5.png"
-            alt="microsoft"
-          />
+      <section class="section about-section" id="about">
+        <div class="section-index">01 — À PROPOS</div>
+        <div class="about-grid">
+          <h2>La technologie<br>au service des <em>idées.</em></h2>
+          <div class="about-content">
+            <p class="lead">Je m'intéresse à la création de solutions numériques utiles, accessibles et bien pensées.</p>
+            <p>Mon parcours en management des systèmes d'information m'a permis de développer une vision transversale des projets digitaux : comprendre un besoin, structurer une solution et travailler avec les outils adaptés.</p>
+            <p>Je consolide aujourd'hui mes compétences techniques à travers des projets pratiques en développement web, programmation et gestion de données. J'aime apprendre en construisant et documenter ce que je réalise.</p>
+            <a class="text-link" href="curriculum%20vitae.pdf" target="_blank" rel="noreferrer">Consulter mon parcours <span>↗</span></a>
+          </div>
         </div>
-        <div class="image-right">
-          <h1>Associations solidaires</h1>
-          <p>
-            Membre de plusieurs associations à savoir: FIDPY(Femmes Ingénieures Diplomées de Polytechnique
-            de Yaoundé.)
-          </p>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-index">02 — COMPÉTENCES</div>
+        <div class="section-heading"><h2>Mes outils &<br><em>domaines d'intérêt.</em></h2><p>Un socle de compétences que je développe et approfondis au fil de mes réalisations.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon">⌘</div><h3>Développement web</h3><p>Création et structuration d'interfaces web.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span></div></article>
+          <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon">▦</div><h3>Programmation & données</h3><p>Logique applicative, manipulation et organisation des données.</p><div class="tags"><span>Python</span><span>MongoDB</span><span>Neo4j</span></div></article>
+          <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon">◈</div><h3>Outils & gestion de projet</h3><p>Découverte et utilisation d'outils de création et de gestion de contenus.</p><div class="tags"><span>WordPress</span><span>Joomla</span><span>GitHub</span></div></article>
         </div>
-      </div>
-    </section>
+        <p class="skills-note">Les compétences affichées reflètent les outils abordés dans mon parcours ; leur niveau de maîtrise varie selon la technologie.</p>
+      </section>
 
-    <footer>
-      <h3>
-        <span class="material-symbols-outlined">
-          magic_button
-        </span>
-        Yvanna BEKOUMA
-      </h3>
+      <section class="section projects-section" id="projects">
+        <div class="section-index">03 — SÉLECTION DE PROJETS</div>
+        <div class="section-heading projects-heading"><h2>Apprendre en<br><em>faisant.</em></h2><p>Quelques réalisations et expériences qui illustrent mon intérêt pour les produits numériques.</p></div>
+        <div class="projects-list">
+          <article class="project-card">
+            <div class="project-image"><img src="Figures/Capture%20d%27%C3%A9cran%202024-11-29%20061501.png" alt="Aperçu du projet de boutique de vêtements" loading="lazy"><span class="project-index">01</span></div>
+            <div class="project-details"><div class="project-type">PROJET WEB · SITE VITRINE</div><h3>Concept de boutique en ligne</h3><p>Maquette de présentation de vêtements et de prix, pensée pour permettre aux visiteurs de parcourir une sélection de produits et de comparer les budgets.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+          </article>
+          <article class="project-card project-reverse">
+            <div class="project-image"><img src="Figures/bo3.png" alt="Visuel du projet d'application mobile étudiante" loading="lazy"><span class="project-index">02</span></div>
+            <div class="project-details"><div class="project-type">PROJET COLLABORATIF · APPLICATION</div><h3>Application de communication étudiante</h3><p>Expérience de projet collectif autour d'une application destinée à faciliter les échanges entre étudiants d'une même promotion et enseignants.</p><div class="tags"><span>Travail d'équipe</span><span>Conception</span><span>Communication</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-image"><img src="Figures/bo5.png" alt="Visuel lié à l'engagement associatif" loading="lazy"><span class="project-index">03</span></div>
+            <div class="project-details"><div class="project-type">ENGAGEMENT · ASSOCIATIF</div><h3>Engagement associatif</h3><p>Participation à des initiatives associatives, notamment autour de la valorisation des femmes dans les domaines scientifiques et techniques.</p><div class="tags"><span>Engagement</span><span>Collaboration</span><span>Communauté</span></div></div>
+          </article>
+        </div>
+        <div class="featured-project">
+          <div><span class="project-type">PROJET PERSONNEL · EN CONSTRUCTION</span><h3>PrestigeOS</h3><p>Une plateforme de gestion de propriétés et de réservations que je développe pour approfondir React, TypeScript, Node.js, les API REST et PostgreSQL.</p></div>
+          <span class="coming-soon">EN COURS <i>↗</i></span>
+        </div>
+      </section>
 
-      <p>&copy; Yvanna BEKOUMA 2024</p>
-    </footer>
+      <section class="contact-section" id="contact">
+        <div class="section-index">04 — CONTACT</div>
+        <div class="contact-content"><p class="contact-kicker">UNE IDÉE, UNE OPPORTUNITÉ ?</p><h2>Construisons quelque<br><em>chose ensemble.</em></h2><p>Je suis disponible pour échanger autour de projets web, d'opportunités en alternance et de collaborations.</p><div class="contact-actions"><a class="button button-primary" href="mailto:yvibeks099@gmail.com">M'envoyer un e-mail <span>↗</span></a><a class="button button-quiet" href="https://github.com/Yvi-Beks" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div></div>
+        <div class="contact-decoration">YB<span>.</span></div>
+      </section>
+    </main>
 
-    <script src="index.js"></script>
-  </body>
+    <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">YB</span><span>Yvanna<span class="brand-dot">.</span></span></a><p>Portfolio personnel · Construit avec HTML, CSS & JavaScript</p><a href="#home" class="back-top">Retour en haut ↑</a><small>© <span id="year"></span> Yvanna Bekouma</small></footer>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
