@@ -2,19 +2,13 @@
 
 > Développement web · Interfaces accessibles · Applications Full-Stack
 
-Bienvenue sur mon portfolio. Ce dépôt présente mon parcours, mes projets et mon évolution en développement web.
+Portfolio personnel : parcours, compétences et projets numériques.
 
 ## À propos
 
 Je développe mes compétences en conception d'interfaces web et en développement d'applications. Je travaille notamment avec HTML, CSS et JavaScript, et je construis progressivement des projets Full-Stack pour approfondir TypeScript, React, Node.js, les API REST et PostgreSQL.
 
 Je privilégie des projets documentés, testables et construits étape par étape.
-
-## Contenu
-
-- **Portfolio personnel** : présentation, parcours et projets.
-- **Projets techniques** : liens vers les dépôts et documentation associée.
-- **Évolution** : améliorations continues de l'interface, de l'accessibilité et de la qualité du code.
 
 ## Projets
 
@@ -26,10 +20,18 @@ Je privilégie des projets documentés, testables et construits étape par étap
 
 > Les projets en cours sont indiqués comme tels. Les technologies listées ne signifient pas que chaque fonctionnalité est déjà terminée.
 
+## Déploiement du portfolio
+
+Le site est un site statique. Le workflow GitHub Actions situé dans `.github/workflows/deploy-pages.yml` prépare son déploiement sur GitHub Pages à chaque mise à jour de la branche `main`.
+
+Pour activer la première publication : ouvrir **Settings → Pages**, puis choisir **GitHub Actions** comme source de déploiement. Le site sera ensuite accessible à l'adresse :
+
+https://yvi-beks.github.io/Mon-PortFolio/
+
 ## Me contacter
 
 - GitHub : [@Yvi-Beks](https://github.com/Yvi-Beks)
-- LinkedIn : ajoute ici l'URL exacte de ton profil LinkedIn
+- LinkedIn : ajouter ici le lien direct vers le profil LinkedIn.
 
 ---
 
