@@ -1,15 +1,23 @@
-let darkMode = false;
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
 
-function changeDarkMode() {
-  if (darkMode) {
-    darkMode = false;
-    document.documentElement.style.setProperty("--text-color", "black");
-    document.documentElement.style.setProperty("--background-color", "#efe7e5");
-    document.getElementById("dark-light-mode").innerHTML = "Dark mode";
-  } else {
-    darkMode = true;
-    document.documentElement.style.setProperty("--text-color", "white");
-    document.documentElement.style.setProperty("--background-color", "black");
-    document.getElementById("dark-light-mode").innerHTML = "Light mode";
-  }
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute("aria-label", isOpen ? "Fermer le menu" : "Ouvrir le menu");
+    menuToggle.textContent = isOpen ? "×" : "☰";
+  });
+
+  navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Ouvrir le menu");
+      menuToggle.textContent = "☰";
+    });
+  });
 }
+
+const year = document.getElementById("year");
+if (year) year.textContent = String(new Date().getFullYear());
